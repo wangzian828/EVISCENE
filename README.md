@@ -190,7 +190,7 @@ to be correct; inspect the cited evidence before relying on a conclusion.
 | --- | --- | --- |
 | [EviScene-SFT](https://huggingface.co/ZiAnwang/EviScene/tree/main/models/sft) | Qwen3.5-9B policy after supervised fine-tuning | Available |
 | [EviScene-PSD](https://huggingface.co/ZiAnwang/EviScene/tree/main/models/psd) | Qwen3.5-9B policy after SFT and PSD | Available |
-| [EviLens train](https://huggingface.co/ZiAnwang/EviScene/tree/main/datasets/EviLens/train) | 8,647 images with paired metadata | Available |
+| [EviLens train](https://huggingface.co/ZiAnwang/EviScene/tree/main/datasets/EviLens/train) | 8,597 images with paired metadata | Available |
 | [EviLens test](https://huggingface.co/ZiAnwang/EviScene/tree/main/datasets/EviLens/test) | 1,527 images with paired metadata | Available |
 
 Code is at the Hugging Face repository root. The two checkpoints belong under

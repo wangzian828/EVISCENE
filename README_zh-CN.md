@@ -175,7 +175,7 @@ python -m eviscene.render_trace_html runs/example/image.jpg.json
 | --- | --- | --- |
 | [EviScene-SFT](https://huggingface.co/ZiAnwang/EviScene/tree/main/models/sft) | 经过监督微调的 Qwen3.5-9B 策略模型 | 已发布 |
 | [EviScene-PSD](https://huggingface.co/ZiAnwang/EviScene/tree/main/models/psd) | 经过 SFT 和 PSD 的 Qwen3.5-9B 策略模型 | 已发布 |
-| [EviLens train](https://huggingface.co/ZiAnwang/EviScene/tree/main/datasets/EviLens/train) | 8,647 张图像及配套元数据 | 已发布 |
+| [EviLens train](https://huggingface.co/ZiAnwang/EviScene/tree/main/datasets/EviLens/train) | 8,597 张图像及配套元数据 | 已发布 |
 | [EviLens test](https://huggingface.co/ZiAnwang/EviScene/tree/main/datasets/EviLens/test) | 1,527 张图像及配套元数据 | 已发布 |
 
 Hugging Face 仓库根目录为代码；两个权重分别放在 `models/sft/` 和 `models/psd/`，
